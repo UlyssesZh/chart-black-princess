@@ -1,0 +1,10 @@
+{
+  "charts": [
+    {
+      "id": "difficulty-0",
+      "file": "Master.json"
+    }
+  ],
+  "activeChart": "difficulty-0",
+  "macros": []
+}
