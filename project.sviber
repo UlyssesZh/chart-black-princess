@@ -3,8 +3,12 @@
     {
       "id": "difficulty-0",
       "file": "Master.json"
+    },
+    {
+      "id": "difficulty-1",
+      "file": "Special.json"
     }
   ],
-  "activeChart": "difficulty-0",
+  "activeChart": "difficulty-1",
   "macros": []
 }
